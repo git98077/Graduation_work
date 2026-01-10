@@ -34,7 +34,7 @@
 - **DHT11 溫濕度感測器** × 1
 - **薄膜鍵盤（4×4）** × 1
 - **按鈕開關** × 2
-- **杜邦線、麵包板** 若干
+- **杜邦線、麵包板**
 
 ### 連接方式
 
@@ -54,7 +54,7 @@
 ## 軟體需求
 
 ### 開發環境
-- **Arduino IDE** (版本 1.8.x 或以上)
+- **Arduino IDE** (版本 2.3.4 或以上)
 - **ESP32 開發板支援** (需安裝 ESP32 開發板套件)
 
 ### 所需函式庫
@@ -95,7 +95,6 @@ const char* mqttPassword = "";                  // MQTT 密碼（若需要）
    - 下載並安裝 Arduino IDE
    - 在 Arduino IDE 中新增 ESP32 開發板支援：
      - 檔案 → 偏好設定 → 額外的開發板管理員網址
-     - 新增：`https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json`
      - 工具 → 開發板 → 開發板管理員 → 搜尋「ESP32」並安裝
 
 2. **安裝函式庫**
@@ -191,16 +190,6 @@ const char* mqttPassword = "";                  // MQTT 密碼（若需要）
 - ✅ 人機介面設計與控制功能
 - ✅ 穩定的系統架構與錯誤處理機制
 
-## 未來改進方向
-
-- [ ] 增加更多環境感測器（如 PM2.5、光照強度等）
-- [ ] 開發網頁或手機 App 進行數據視覺化
-- [ ] 實現自動控制功能（如根據 CO2 濃度自動開啟窗戶）
-- [ ] 增加數據儲存功能（如使用 SD 卡或資料庫）
-- [ ] 優化電源管理，延長電池供電時間
-
-## 技術文件
-
 ### 通訊協定
 - **串列通訊**：Arduino UNO 與 ESP32 之間使用 9600 波特率
 - **MQTT 協定**：使用 PubSubClient 函式庫實現 MQTT 通訊
@@ -209,24 +198,3 @@ const char* mqttPassword = "";                  // MQTT 密碼（若需要）
 ### 感測器規格
 - **DHT11**：溫度範圍 0-50°C，濕度範圍 20-90% RH
 - **DS-CO2-20**：CO2 測量範圍 0-5000 ppm
-
-## 授權資訊
-
-本專案為畢業專案作品，僅供學術研究與學習使用。
-
-## 作者資訊
-
-- **專案名稱**：智慧環境監控系統
-- **開發日期**：2024
-- **開發環境**：Arduino IDE, ESP32, Arduino UNO
-
-## 參考資料
-
-- [ESP32 官方文件](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/)
-- [Arduino 官方文件](https://www.arduino.cc/reference/en/)
-- [MQTT 協定說明](https://mqtt.org/)
-- [PubSubClient 函式庫文件](https://github.com/knolleary/pubsubclient)
-
----
-
-**注意事項**：使用本專案前請確認所有硬體連接正確，並注意用電安全。如有任何問題，請參考故障排除章節或查閱相關技術文件。
