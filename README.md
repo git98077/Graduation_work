@@ -198,3 +198,5 @@ const char* mqttPassword = "";                  // MQTT 密碼（若需要）
 ### 感測器規格
 - **DHT11**：溫度範圍 0-50°C，濕度範圍 20-90% RH
 - **DS-CO2-20**：CO2 測量範圍 0-5000 ppm
+### 實體照片
+- **Google雲端**:https://docs.google.com/document/d/12cjvOXgx54EPzJR44O778YTtEKvA5TC86goNe7Baz4s/edit?usp=sharing
